@@ -140,6 +140,9 @@ http://localhost:5173
 
 ---
 
+## 📌 Video
+https://drive.google.com/file/d/1Lj7TGg5dtE5WoQlXCZ2qwzEzPHuQ5S7i/view?usp=sharing
+
 ## 📌 Important Notes
 
 * ✅ A **good internet connection** improves scraping reliability
